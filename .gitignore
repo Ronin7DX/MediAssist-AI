@@ -1,0 +1,14 @@
+# IDEs
+.idea/
+.vscode/
+__pycache__/
+
+# Virtual Environments
+venv/
+env/
+
+# Environment Variables (Never commit API keys!)
+.env
+.venv
+# Vector Database
+chroma_db/
